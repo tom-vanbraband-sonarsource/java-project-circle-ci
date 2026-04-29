@@ -1,3 +1,5 @@
-public class AnotherClass {
+package com.sonarsource.javaprojectcircleci;
+
+public interface AnotherClass {
 
 }
